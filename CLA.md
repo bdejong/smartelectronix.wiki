@@ -1,9 +1,8 @@
 This page will contain more information about the [Contributor License Agreement](https://en.wikipedia.org/wiki/Contributor_License_Agreement) for people who want to collaborate on the project.
 
-If you are an individual, please send a signed-and-scanned copy of:
-https://github.com/bdejong/smartelectronix/raw/master/docs/smartelectronix-Individual-cla.pdf
-to bram.dejong@gmail.com for contributions to the project.
+The Contributor License Agreement allows the commercial licensing of contributions to these plugins.
 
-If you are an entity, please send a signed-and-scanned copy of:
-https://github.com/bdejong/smartelectronix/raw/master/docs/smartelectronix-entity-cla.pdf
-to bram.dejong@gmail.com for contributions to the project.
+* If you are an individual, please send a filled in, signed and scanned copy of the [Individual CLA license](smartelectronix/docs/CLA/Plugins by Bram @ Smartelectronix-Individual.pdf) to bram.dejong@gmail.com for contributions to the project.
+* If you are an entity, please send a filled in, signed and scanned copy of of the [Entity CLA license](smartelectronix/docs/CLA/Plugins by Bram @ Smartelectronix-Entity.pdf) to bram.dejong@gmail.com for contributions to the project.
+
+Pull requests will only be allowed by parties who have signed the CLA.
